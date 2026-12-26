@@ -60,13 +60,41 @@
 </style>
 </head>
 <body> 
-    wow 
-</body>
+    wow
+ 
 <div>
     <input placeholder="whoa u can write stuff here">
    
 
 </div>
+<a href="secret.html">
 <img src="https://user84405.na.imgto.link/public/20261224/4164066f221f3eede85faf7e-img-0720.avif" height="300px" alt="hoverguy" class="hover-guy">
-    <a href="index.html" class="text-box"> back home </a>
+    </a>
+<input type="text" id="userInput" placeholder="calculator (type)">
+<button onclick="checkInput()">Calculate</button>
+<P id="response"></p>
+
+<script>
+function checkInput() {
+    const text=document.getElementById("userInput").value.trim();
+    const responseElement=document.getElementById("response");
+    const answers= [
+        "21",
+        "1300",
+        "91842",
+        "2",
+        "2910"
+    ];
+    if (text == "2") {
+    responseElement.textContent = "1";
+}  else {
+    const randomIndex = Math.floor(Math.random() * answers.length);
+    responseElement.textContent = answers[randomIndex];}
+}
+</script>
+<a href="index.html" class="text-box"> back home </a>
+<img src="https://user84405.na.imgto.link/public/20261226/9e5ba28659b28dc0a1fc4b3c-back-of-shark.avif" height="300px" alt="hoverguy" class="hover-guy">
+<img src="https://user84405.na.imgto.link/public/20261226/033596d47c153ebf61b0ceb8-mid-of-shark.avif" height="300px" alt="hoverguy" class="hover-guy"> 
+<img src="https://user84405.na.imgto.link/public/20261226/56e2afcfe9838a662814c96a-img-0726.avif" height="300px" alt="hoverguy" class="hover-guy"> 
+<img src="https://user84405.na.imgto.link/public/20261226/13de2c09b61988b644550f26-fornt.avif" height="300px" alt="hoverguy" class="hover-guy"> 
 </body> 
